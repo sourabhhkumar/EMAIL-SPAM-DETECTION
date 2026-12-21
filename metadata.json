@@ -1,0 +1,6 @@
+{
+  "name": "SmartMail AI",
+  "description": "Intelligent email spam detection and classification dashboard with real TF-IDF + ML models, bulk CSV analysis, and SQLite history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

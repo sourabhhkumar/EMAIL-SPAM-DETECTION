@@ -1,0 +1,91 @@
+/* SmartMail AI — Deep Navy, Electric Blue & Indigo Cybersecurity Theme (Streamlit) */
+
+.stApp {
+  background: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.14), transparent 36%),
+              radial-gradient(circle at 88% 8%, rgba(99, 102, 241, 0.14), transparent 38%),
+              linear-gradient(180deg, #060b18 0%, #091022 100%);
+  color: #f1f5f9;
+}
+
+section[data-testid="stSidebar"] {
+  background: linear-gradient(180deg, #091022 0%, #060b18 100%);
+  border-right: 1px solid #1b2a4a;
+}
+
+.sm-hero {
+  background: linear-gradient(135deg, rgba(14, 26, 54, 0.92) 0%, rgba(12, 20, 40, 0.95) 55%, rgba(24, 21, 58, 0.92) 100%);
+  border: 1px solid #1b2a4a;
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+}
+
+.sm-hero h1 {
+  margin: 0;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.sm-hero p {
+  margin: 6px 0 0 0;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+.sm-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  border: 1px solid #1b2a4a;
+  border-radius: 12px;
+  background: rgba(12, 20, 40, 0.78);
+  backdrop-filter: blur(8px);
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+}
+
+div[data-testid="stMetric"] {
+  background: rgba(12, 20, 40, 0.88);
+  border: 1px solid #1b2a4a;
+  border-radius: 14px;
+  padding: 18px 20px;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+div[data-testid="stMetric"]:hover {
+  border-color: rgba(59, 130, 246, 0.6);
+  transform: translateY(-1px);
+}
+
+div[data-testid="stMetricValue"] {
+  font-variant-numeric: tabular-nums;
+}
+
+.sm-light .stApp {
+  background: #f4f7fc;
+  color: #0f172a;
+}
+
+.sm-light .sm-hero {
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 55%, #eef2ff 100%);
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.sm-light .sm-hero h1 {
+  color: #0f172a;
+}
+
+.sm-light .sm-hero p {
+  color: #475569;
+}
+
+.sm-light .sm-topbar,
+.sm-light div[data-testid="stMetric"] {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  color: #0f172a;
+}
